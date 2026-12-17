@@ -1,0 +1,113 @@
+{
+  "mission": {
+    "PID + geometric": {
+      "controller": "PID + geometric attitude",
+      "used_estimator": true,
+      "tracking_rms_m": 0.1704,
+      "tracking_max_m": 0.3281,
+      "motor_saturation_pct": 0.0,
+      "final_position_error_m": 0.0507,
+      "ekf_pos_rms_m": 0.2096,
+      "gps_pos_rms_m": 1.5647,
+      "ekf_yaw_rms_deg": 0.6724,
+      "ekf_within_3sigma_pct": 100.0
+    },
+    "LQR + integral": {
+      "controller": "LQR + integral",
+      "used_estimator": true,
+      "tracking_rms_m": 0.1719,
+      "tracking_max_m": 0.3211,
+      "motor_saturation_pct": 0.075,
+      "final_position_error_m": 0.041,
+      "ekf_pos_rms_m": 0.2096,
+      "gps_pos_rms_m": 1.5647,
+      "ekf_yaw_rms_deg": 0.6652,
+      "ekf_within_3sigma_pct": 100.0
+    }
+  },
+  "mission_perfect_state": {
+    "PID + geometric": {
+      "controller": "PID + geometric attitude",
+      "used_estimator": false,
+      "tracking_rms_m": 0.078,
+      "tracking_max_m": 0.2039,
+      "motor_saturation_pct": 0.0,
+      "final_position_error_m": 0.0448
+    },
+    "LQR + integral": {
+      "controller": "LQR + integral",
+      "used_estimator": false,
+      "tracking_rms_m": 0.0705,
+      "tracking_max_m": 0.1857,
+      "motor_saturation_pct": 0.0,
+      "final_position_error_m": 0.0454
+    }
+  },
+  "gust_8ms": {
+    "PID + geometric": {
+      "peak_drift_m": 0.2581,
+      "recovery_time_s": 1.988,
+      "saturation_pct": 0.0
+    },
+    "LQR + integral": {
+      "peak_drift_m": 0.2748,
+      "recovery_time_s": 3.1,
+      "saturation_pct": 0.0
+    }
+  },
+  "gust_sweep_peak_drift_m": {
+    "amplitudes": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "PID + geometric": [
+      0.0173,
+      0.0677,
+      0.1487,
+      0.2581,
+      0.3938,
+      0.5532,
+      0.8518
+    ],
+    "LQR + integral": [
+      0.0189,
+      0.0735,
+      0.1605,
+      0.2748,
+      0.4087,
+      0.5509,
+      0.687
+    ]
+  },
+  "gps_outage": {
+    "outage_s": 8.0,
+    "max_horizontal_error_during_m": 1.8005,
+    "error_within_3sigma_during_pct": 100.0,
+    "horizontal_error_2s_after_m": 0.1165
+  },
+  "monte_carlo": {
+    "PID + geometric": {
+      "runs": 50,
+      "tracking_rms_median_m": 0.1619,
+      "tracking_rms_p95_m": 0.2191,
+      "tracking_max_worst_m": 0.574,
+      "within_1m_all_flight_pct": 100.0,
+      "ekf_rms_median_m": 0.1571,
+      "gps_rms_median_m": 1.557
+    },
+    "LQR + integral": {
+      "runs": 50,
+      "tracking_rms_median_m": 0.1573,
+      "tracking_rms_p95_m": 0.2058,
+      "tracking_max_worst_m": 0.6402,
+      "within_1m_all_flight_pct": 100.0,
+      "ekf_rms_median_m": 0.1572,
+      "gps_rms_median_m": 1.557
+    }
+  }
+}
